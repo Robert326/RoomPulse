@@ -1,4 +1,4 @@
-FROM python:3.11.9-slim-bookworm AS builder
+FROM python:3.11.18-slim-bookworm AS builder
 
 RUN python -m venv /opt/venv
 
@@ -10,7 +10,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # runtime - final img
 
-FROM python:3.11.9-slim-bookworm AS runtime
+FROM python:3.11.18-slim-bookworm AS runtime
 
 ENV PYTHONDONTWRITEBYTECODE=1 \ 
     PYTHONUNBUFFERED=1 \
